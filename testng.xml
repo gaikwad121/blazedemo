@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+    <classes>
+      <class name="blazedemo_Test.test_blazedemo"/>
+      <class name="base.BaseTest"/>
+      <class name="blazedemo_Test.home_Tes"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
