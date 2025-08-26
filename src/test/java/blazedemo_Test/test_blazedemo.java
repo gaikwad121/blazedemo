@@ -5,7 +5,7 @@ import org.testng.annotations.Test;
 import base.BaseTest;
 import blazedemo_Pages.flight_Price_Selection;
 import blazedemo_Pages.travel_The_World;
-
+// blazedemo flightselection according user choice
 public class test_blazedemo extends BaseTest {
 	String min=null;
     String max=null;
